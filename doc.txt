@@ -1,0 +1,23 @@
+Disease Category:
+
+Dermatology
+Nephrology
+Opthalmology
+Neurology
+Gynaecology
+Pychology
+Cardialogist
+EndoCrinology
+paediatrics
+Oncology 
+
+
+Admin Login Credentials
+Email: joelvijay319@gmail.com
+Password: joel333
+
+Patient Login Credentials
+Email: joelpatient@gmail.com
+Password: joel333
+
+Pending in Patient form 77 th line, integrating the token into the payment end point
